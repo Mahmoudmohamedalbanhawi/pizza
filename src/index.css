@@ -67,7 +67,10 @@ span{
 {
   text-align: center;
 }
-
+.p-10
+{
+  padding: 10px;
+}
 .font-size-md
 {
   font-size: 1.5rem;
@@ -78,11 +81,11 @@ span{
   font-size: 2rem;;
 }
 
-.pizza.sold-out img {
+.sold-out img {
   filter: grayscale();
   opacity: 0.8;
 }
-.pizza.sold-out {
+.sold-out {
   color: #888;
 }
 .header h1::after
@@ -97,6 +100,14 @@ span{
 
 
 }
+.flex-col
+{
+  flex-direction: column;
+}
+.mt-auto 
+{
+  margin-top: auto;
+}
 
 .header h1::before
 {
@@ -109,4 +120,52 @@ span{
   right: -10%;
 
 
+}
+
+.mt-10 
+{
+  margin-top: 10px;
+}
+.mb-10 
+{
+  margin-bottom: 10px;
+}
+.w-50
+{
+  width: 50%;
+}
+.flex
+{
+  display: flex;
+
+}
+.flex-row 
+{
+  flex-direction: row;
+}
+.flex-wrap 
+{
+  flex-wrap: wrap;
+}
+
+
+li{
+  list-style-type: none;
+}
+img 
+{
+  width: 12rem ;
+  align-self: flex-start;
+}
+.w-80 
+{
+  width: 80%;
+}
+.gap-2
+{
+  gap: 2rem;
+}
+.mb-auto 
+{
+  margin-bottom: auto;
 }
